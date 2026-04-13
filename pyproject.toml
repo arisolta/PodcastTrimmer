@@ -1,0 +1,23 @@
+[project]
+name = "podcasttrimmer"
+version = "0.1.0"
+description = "Remove dead silence from audio recordings while preserving natural speech rhythm"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "torch",
+    "torchaudio",
+    "silero-vad",
+    "pydub",
+    "soundfile>=0.13.1",
+]
+
+[project.scripts]
+podcasttrimmer = "podcasttrimmer.main:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = []
