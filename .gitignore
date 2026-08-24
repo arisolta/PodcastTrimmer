@@ -1,8 +1,13 @@
-# uv
-.venv/
-uv.lock
+# Wails / Go
+build/bin/
+build/windows/installer/wails_tools.nsh
+build/windows/installer/tmp/
+node_modules/
+*.app
+*.exe
 
 # Python
+.venv/
 __pycache__/
 *.py[cod]
 *.so
@@ -24,6 +29,18 @@ __pycache__/
 *.swp
 *.swo
 
-# Audio outputs (keep your original files!)
+# Local secrets
+.env
+
+# Audio & Test Files
 *_trimmed.*
 output/
+Test.m4a
+test.m4a
+*.m4a
+*.mp3
+*.wav
+*.aac
+*.flac
+*.ogg
+*.opus

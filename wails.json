@@ -1,0 +1,10 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "podcasttrimmer",
+  "outputfilename": "podcasttrimmer",
+  "wailsjsdir": "./frontend",
+  "author": {
+    "name": "arisolta",
+    "email": "90561629+arisolta@users.noreply.github.com"
+  }
+}
